@@ -1,0 +1,6 @@
+{
+  "name": "Sik-Tech AI",
+  "description": "An empathetic financial assistant and hyper-local commercial ecosystem coordinator for consumers, farmers, and restaurant owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
